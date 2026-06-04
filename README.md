@@ -1,5 +1,5 @@
 # Terraform AWS EC2 Demo
-Provisions a t2.micro EC2 instance on AWS ap-south-1 using Terraform.
+Provisions a t3.micro EC2 instance on AWS ap-south-1 using Terraform.
 
 ## What it does
 - Creates EC2 instance with security group
